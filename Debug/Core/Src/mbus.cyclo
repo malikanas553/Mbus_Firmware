@@ -1,0 +1,5 @@
+../Core/Src/mbus.c:50:22:mbus_receive_byte	4
+../Core/Src/mbus.c:65:15:mbus_init	5
+../Core/Src/mbus.c:88:15:m_bus_get_energy	21
+../Core/Src/mbus.c:176:6:mbus_build_short_frame	1
+../Core/Src/mbus.c:185:6:mbus_build_long_frame	5

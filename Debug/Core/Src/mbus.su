@@ -1,0 +1,5 @@
+../Core/Src/mbus.c:50:22:mbus_receive_byte	24	static
+../Core/Src/mbus.c:65:15:mbus_init	24	static
+../Core/Src/mbus.c:88:15:m_bus_get_energy	304	static
+../Core/Src/mbus.c:176:6:mbus_build_short_frame	16	static
+../Core/Src/mbus.c:185:6:mbus_build_long_frame	24	static
